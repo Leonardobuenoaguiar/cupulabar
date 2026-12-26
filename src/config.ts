@@ -16,7 +16,7 @@ export const SITE = {
 
   /** Perfil do Instagram */
   instagramHandle: "@acupulapoa",
-  instagramUrl: "https://www.instagram.com/acupula.poa",
+  instagramUrl: "https://www.instagram.com/acupulabar.poa",
 
   address: {
     street: "Rua Lima e Silva, 1467",
