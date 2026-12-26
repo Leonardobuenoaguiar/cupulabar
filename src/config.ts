@@ -10,13 +10,13 @@ export const SITE = {
   tagline: "Drinkeria · Narguilé · Eventos",
 
   /** WhatsApp do estabelecimento: somente números, com DDI 55 + DDD */
-  whatsappNumber: "5551994059740",
+  whatsappNumber: "555192732871",
   /** Como o número aparece na tela */
-  whatsappDisplay: "(51) 99405-9740",
+  whatsappDisplay: "(51) 9273-2871",
 
   /** Perfil do Instagram */
   instagramHandle: "@acupulapoa",
-  instagramUrl: "https://www.instagram.com/acupulapoa",
+  instagramUrl: "https://www.instagram.com/acupula.poa",
 
   address: {
     street: "Rua Lima e Silva, 1467",
